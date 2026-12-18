@@ -76,6 +76,12 @@ To protect implementation details, only the high-level technology categories are
 
 ---
 
+### Language Breakdown
+
+![Languages breakdown](docs/languages.svg)
+
+---
+
 ## Conceptual Project Structure
 
 ```text
