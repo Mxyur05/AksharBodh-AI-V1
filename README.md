@@ -7,7 +7,7 @@
 [![Focus](https://img.shields.io/badge/mode-Local--First%20%26%20Private-2F6F4E)](#security--privacy)
 [![Languages](https://img.shields.io/badge/scripts-English%20%7C%20Hindi%20%7C%20Marathi%20%7C%20Sanskrit-8A3B12)](#overview)
 
-> **Public Showcase Repository:** This repository presents the architecture, capabilities, design system, and roadmap for **AksharBodh AI V1**. Production source code, internal prompts, inference pipelines, and security layers are maintained separately in a private repository.
+> **Repository Notice:** This public edition serves as a curated overview of **AksharBodh AI V1** — highlighting its architecture, design language, and capabilities. To safeguard ongoing development, intellectual property, and user privacy, the original working files and core implementation are maintained privately within a restricted environment and are not distributed publicly. Live walkthroughs and technical discussions are available upon request for verified collaborations or evaluations.
 
 ---
 
@@ -89,7 +89,7 @@ AksharBodh-AI-V1/
     └── screenshots/           # UI gallery assets (upload clean screenshots here)
 ```
 
-> Full source code modules, prompt definitions, evaluation suites, and deployment configs live in the private production repository.
+> The complete working codebase, internal configurations, and active modules are stewarded privately as proprietary assets and are shared selectively for verified reviews or collaborations.
 
 ---
 

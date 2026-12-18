@@ -14,4 +14,4 @@ If you spot a security or privacy concern in this showcase or a live demo shared
 
 ## Public Repository Scope
 
-This repository contains documentation and showcase media only; it does not distribute runnable backend or frontend source code.
+This showcase edition presents curated documentation and visual previews only. To uphold security hygiene, intellectual property stewardship, and privacy commitments, the original runnable source files, environment configurations, and internal logic remain within a private, access-controlled environment.
