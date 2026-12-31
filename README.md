@@ -113,11 +113,11 @@ Application Service Layer (Cloud Linux Virtual Machine)
 
 | Language | Share | Distribution |
 | :--- | ---: | :--- |
-| **JavaScript** | 83.1% | ![83.1%](https://img.shields.io/badge/-F7DF1E?style=flat-square) |
-| **Python** | 7.5% | ![7.5%](https://img.shields.io/badge/-3776AB?style=flat-square) |
-| **PowerShell** | 4.6% | ![4.6%](https://img.shields.io/badge/-5391FE?style=flat-square) |
-| **CSS** | 3.5% | ![3.5%](https://img.shields.io/badge/-1572B6?style=flat-square) |
-| **HTML** | 1.3% | ![1.3%](https://img.shields.io/badge/-E34F26?style=flat-square) |
+| **JavaScript** | 83.1% | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 |
+| **Python** | 7.5% | 🟦🟦 |
+| **PowerShell** | 4.6% | 🟦 |
+| **CSS** | 3.5% | 🟦 |
+| **HTML** | 1.3% | 🟧 |
 
 ### Stack & tooling tags
 
