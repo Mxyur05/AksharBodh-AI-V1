@@ -98,10 +98,28 @@ Application Service Layer (Cloud Linux Virtual Machine)
 | **Storage** | Embedded local relational database for manuscripts, sticky notes, and chat threads |
 | **Design System** | Custom Indian heritage parchment & temple theme with light/dark CSS tokens |
 
-### Language Breakdown
+## Language Breakdown
 
-<!-- Keep your existing chart image path from docs/ here if already uploaded -->
-![Language Breakdown](docs/languages.svg)
+> Source distribution reflects the private reference implementation (`AksharBodh-AI`); this public showcase repository contains documentation and visual assets.
+
+| Language | Share | Distribution |
+| :--- | ---: | :--- |
+| **JavaScript** | 83.1% | `█████████████████░░░` |
+| **Python** | 7.5% | `██░░░░░░░░░░░░░░░░░░` |
+| **PowerShell** | 4.6% | `█░░░░░░░░░░░░░░░░░░░` |
+| **CSS** | 3.5% | `█░░░░░░░░░░░░░░░░░░░` |
+| **HTML** | 1.3% | `░░░░░░░░░░░░░░░░░░░░` |
+
+<details>
+<summary>Stack & tooling tags</summary>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=fff)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=fff)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=fff)
+
+</details>
 
 ---
 
