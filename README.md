@@ -20,6 +20,8 @@ A privacy-first bilingual study and manuscript intelligence platform transformin
 
 ---
 
+![AksharBodh AI Walkthrough](docs/demo.webp)
+
 ## Live Demo
 
 **[Open AksharBodh AI →](https://aksharbodh-ai.vercel.app/)**
