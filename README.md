@@ -18,9 +18,16 @@ A privacy-first bilingual study and manuscript intelligence platform transformin
 
 > **Showcase Notice:** This public repository presents the architecture, interface design, and capabilities of **AksharBodh AI V1**. Core source code and deployment configurations are maintained privately to protect intellectual property and ongoing development. Technical walkthroughs are available on request for verified reviews or collaborations.
 
+<p align="center">
+  <a href="https://github.com/Mxyur05/AksharBodh-AI-V1/releases/tag/v1.0.0">
+    <img src="docs/demo.webp" alt="AksharBodh AI Walkthrough" width="100%" />
+  </a>
+</p>
+
+> 🔇 Inline preview is silent. [Watch full 1080p walkthrough with audio (v1.0.0)](https://github.com/Mxyur05/AksharBodh-AI-V1/releases/tag/v1.0.0) · [Download MP4](docs/AksharBodh-AI-walkthrough.mp4)
+
 ---
 
-![AksharBodh AI Walkthrough](docs/demo.webp)
 
 ## Live Demo
 
