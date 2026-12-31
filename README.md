@@ -101,7 +101,7 @@ Application Service Layer (Cloud Linux Virtual Machine)
 ### Language Breakdown
 
 <!-- Keep your existing chart image path from docs/ here if already uploaded -->
-![Language Breakdown](docs/language-breakdown.png)
+![Language Breakdown](docs/languages.svg)
 
 ---
 
