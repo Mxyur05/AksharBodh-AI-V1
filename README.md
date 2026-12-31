@@ -24,7 +24,7 @@ A privacy-first bilingual study and manuscript intelligence platform transformin
   </a>
 </p>
 
-> 🔇 Inline preview is silent. [Watch full 1080p walkthrough with audio (v1.0.0)](https://github.com/Mxyur05/AksharBodh-AI-V1/releases/tag/v1.0.0) · [Download MP4](docs/AksharBodh-AI-walkthrough.mp4)
+> 🔇 Inline preview is silent. [Watch full 1080p walkthrough with audio (v1.0.0)](https://github.com/Mxyur05/AksharBodh-AI-V1/releases/tag/v1.0.0)
 
 ---
 
