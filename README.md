@@ -175,4 +175,4 @@ Designed, engineered, and owned by **Mayur Bipin Mishra**.
 Copyright © 2026 Mayur Bipin Mishra. **All Rights Reserved.**  
 This project is proprietary. Copying, redistributing, modifying, publishing, sublicensing, or commercially using any part of this work or its design assets requires prior written consent.
 
-For demos, evaluations, or collaboration inquiries, reach out via [GitHub (@Mxyur05)](https://github.com/Mxyur05).
+For demos, evaluations, or collaboration inquiries, reach out via GitHub ([@Mxyur05](https://github.com/Mxyur05)).
