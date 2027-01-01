@@ -111,7 +111,15 @@ Application Service Layer (Cloud Linux Virtual Machine)
 
 > Source distribution reflects the private reference implementation (`AksharBodh-AI`); this public showcase repository contains documentation and visual assets.
 
-![Language Breakdown](docs/language-breakdown.svg)
+${\color{#f1e05a}\rule{166pt}{9pt}}{\color{#3572A5}\rule{15pt}{9pt}}{\color{#3b82f6}\rule{9pt}{9pt}}{\color{#8957e5}\rule{7pt}{9pt}}{\color{#e34c26}\rule{3pt}{9pt}}$
+
+| Language | Share | Distribution |
+| :--- | :---: | :--- |
+| **JavaScript** | `83.1%` | ${\color{#f1e05a}\rule{166pt}{7pt}}{\color{#30363d}\rule{34pt}{7pt}}$ |
+| **Python** | `7.5%` | ${\color{#3572A5}\rule{15pt}{7pt}}{\color{#30363d}\rule{185pt}{7pt}}$ |
+| **PowerShell** | `4.6%` | ${\color{#3b82f6}\rule{9pt}{7pt}}{\color{#30363d}\rule{191pt}{7pt}}$ |
+| **CSS** | `3.5%` | ${\color{#8957e5}\rule{7pt}{7pt}}{\color{#30363d}\rule{193pt}{7pt}}$ |
+| **HTML** | `1.3%` | ${\color{#e34c26}\rule{3pt}{7pt}}{\color{#30363d}\rule{197pt}{7pt}}$ |
 
 ### Stack & tooling tags
 
