@@ -111,13 +111,7 @@ Application Service Layer (Cloud Linux Virtual Machine)
 
 > Source distribution reflects the private reference implementation (`AksharBodh-AI`); this public showcase repository contains documentation and visual assets.
 
-| Language | Share | Distribution |
-| :--- | ---: | :--- |
-| **JavaScript** | 83.1% | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 |
-| **Python** | 7.5% | 🟦🟦 |
-| **PowerShell** | 4.6% | 🟦 |
-| **CSS** | 3.5% | 🟦 |
-| **HTML** | 1.3% | 🟧 |
+![Language Breakdown](docs/language-breakdown.svg)
 
 ### Stack & tooling tags
 
