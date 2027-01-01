@@ -154,7 +154,7 @@ AksharBodh-AI-V1/
 
 ## Security & Privacy
 
-* **Masked internal telemetry:** Engine identifiers and internal stack details are kept out of the UI and public health responses.
+* **Masked runtime telemetry:** Model identifiers, server internals, and environment details are kept out of the live UI and public health responses.
 * **Prompt self-probe guardrails:** Meta-queries attempting to inspect internal implementation are redirected cleanly back to the active study workflow.
 * **Local-first posture:** Built to keep personal study material under user control rather than forcing third-party lock-in.
 
