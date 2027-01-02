@@ -10,7 +10,7 @@
 [![Architecture](https://img.shields.io/badge/Architecture-Local--First-5C4033?style=for-the-badge)](#system-architecture)
 [![License](https://img.shields.io/badge/License-Proprietary-424242?style=for-the-badge)](#ownership--license)
 
-A privacy-first bilingual study and manuscript intelligence platform transforming scanned PDFs, printed folios, camera captures, and English–Devanagari notes into searchable, page-cited, translated, and spoken knowledge.
+A privacy-first multilingual study and manuscript intelligence platform transforming scanned PDFs, printed folios, camera captures, and English–Devanagari notes into searchable, page-cited, translated, and spoken knowledge.
 
 [Live Demo](#live-demo) · [Sanctuary Halls](#the-five-sanctuary-halls) · [Quick Commands](#vidya-sabha-quick-commands) · [Architecture](#system-architecture) · [Security](#security--privacy)
 
@@ -47,7 +47,7 @@ A privacy-first bilingual study and manuscript intelligence platform transformin
 Modern study and archival workflows fragment across OCR tools, translation tabs, PDF viewers, and note apps. **AksharBodh AI** unifies the full pipeline inside an Indian heritage manuscript workspace:
 
 * **Page-Cited Grounded Q&A:** Answers stay anchored to source folio numbers so claims can be checked instantly against the original scan.
-* **Bilingual Core, Multilingual Reach:** Built around English and Devanagari manuscripts with OCR, translation, and voice synthesis spanning Indian and global languages.
+* **Multilingual Core, Multilingual Reach:** Built around English and Devanagari manuscripts with OCR, translation, and voice synthesis spanning Indian and global languages.
 * **Structured Study Tooling:** Convert dense readings into summaries, study notes, glossaries, practice quizzes, and exportable transcripts from one interface.
 * **Privacy-First Design:** Engineered for local-first execution without mandatory cloud lock-in.
 
