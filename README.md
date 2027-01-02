@@ -47,7 +47,7 @@ A privacy-first multilingual study and manuscript intelligence platform transfor
 Modern study and archival workflows fragment across OCR tools, translation tabs, PDF viewers, and note apps. **AksharBodh AI** unifies the full pipeline inside an Indian heritage manuscript workspace:
 
 * **Page-Cited Grounded Q&A:** Answers stay anchored to source folio numbers so claims can be checked instantly against the original scan.
-* **Multilingual Core, Multilingual Reach:** Built around English and Devanagari manuscripts with OCR, translation, and voice synthesis spanning Indian and global languages.
+* **English–Devanagari Core, Multilingual Reach:** Built around English and Devanagari manuscripts with OCR, translation, and voice synthesis spanning Indian and global languages.
 * **Structured Study Tooling:** Convert dense readings into summaries, study notes, glossaries, practice quizzes, and exportable transcripts from one interface.
 * **Privacy-First Design:** Engineered for local-first execution without mandatory cloud lock-in.
 
