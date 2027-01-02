@@ -5,7 +5,7 @@
 **Beyond Reading. Into Understanding.**  
 *पढ़ने से समझने तक।*
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20App-C86D2D?style=for-the-badge)](https://aksharbodh-ai.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20App-C86D2D?style=for-the-badge)](https://aksharbodh-ai.vercel.app/?ref=github)
 [![Status](https://img.shields.io/badge/Status-Active%20Development-2E7D32?style=for-the-badge)](#roadmap)
 [![Architecture](https://img.shields.io/badge/Architecture-Local--First-5C4033?style=for-the-badge)](#system-architecture)
 [![License](https://img.shields.io/badge/License-Proprietary-424242?style=for-the-badge)](#ownership--license)
@@ -31,7 +31,7 @@ A privacy-first bilingual study and manuscript intelligence platform transformin
 
 ## Live Demo
 
-**[Open AksharBodh AI →](https://aksharbodh-ai.vercel.app/)**
+**[Open AksharBodh AI →](https://aksharbodh-ai.vercel.app/?ref=github)**
 
 | Tier | Deployment Model | Availability |
 | :--- | :--- | :--- |
